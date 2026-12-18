@@ -7,8 +7,7 @@ Each version's number and Android `versionCode`. To update, install the new APK 
 **Tested on Galaxy S24+:** Video mode records and saves again (not every resolution and frame rate tried yet). Copy the report works.
 
 **Known problems**
-- Pinch zoom does nothing on the 1× camera. It works on 0.6× at every resolution and frame rate, up to about 8×. The camera report shows the 1× camera contains all three back lenses (ultra-wide, wide and 3× telephoto), so the telephoto will come with the zoom fix.
-- A slow-mo copy can contain the whole clip instead of the part being viewed. Being looked into.
+- Pinch zoom does nothing on the 1× camera at 120 and 240 fps (the zoom number changes, the picture doesn't). At 30 and 60 fps it zooms from 1× to 10×. On 0.6× it works at every frame rate, up to 8×. The 1× camera contains all three back lenses, so at 30 and 60 fps zooming it to 3× or more should use the telephoto.
 - The picture still darkens when recording starts at 120 and 240 fps.
 
 **Fixed**
