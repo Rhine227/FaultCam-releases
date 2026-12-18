@@ -1,4 +1,4 @@
-# FaultCam: test builds
+﻿# FaultCam: test builds
 
 FaultCam is a free Android camera app for troubleshooting machines. It records at the fastest frame rate your phone allows (up to 120 or 240 fps on some phones). **Fault Watch** keeps only the seconds before you press the button, and the slow-motion player steps through them frame by frame, so you can see exactly what jammed, slipped or sparked.
 
@@ -6,7 +6,7 @@ FaultCam is a free Android camera app for troubleshooting machines. It records a
 
 ## Download
 
-**[⬇ Latest version](https://github.com/Rhine227/FaultCam-releases/releases/latest)**: under **Assets**, tap `FaultCam-X.Y.apk`.
+**[⬇ Releases](https://github.com/Rhine227/FaultCam-releases/releases)**: open the newest one at the top, and under **Assets**, tap `FaultCam-X.Y.apk`.
 
 Needs Android 10 or newer.
 
