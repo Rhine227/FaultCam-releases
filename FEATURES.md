@@ -16,9 +16,12 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 
 ## Camera screen
 
+<img src="screenshots/camera-fault-watch.jpg" width="260" alt="Camera screen in Fault Watch mode">
+
 | Feature | Status |
 |---|---|
-| Live preview from the back cameras, with a lens picker (1×, zoom lenses) | ✅ |
+| Live preview, with a lens picker: each back lens (1×, 0.6× ultra-wide and so on) and the front cameras | ✅ |
+| **Video** and **Fault Watch** modes, switched under the settings chips. **All clips** opens the library | ✅ |
 | Lists only the resolutions and frame rates this phone lets apps use: 30, 60, 120 or 240 fps where available | ✅ 120 and 240 at 1080p and 720p appear on the S24+ |
 | 1080p at 120 fps | ✅ Records at 118.5 fps. ⚠️ The picture darkens when recording starts: dark areas go darker, bright areas stay the same. Workaround: add light or raise Brightness |
 | 1080p and 720p at 240 fps | 🧪 Preview runs. One short Fault Watch clip saved at about 224 fps. Not yet tested properly |
@@ -41,8 +44,8 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Feature | Status |
 |---|---|
 | Continuous recording into a rolling buffer, saving the last N seconds when you press stop | ✅ At 1080p 120, saved 15 s at 118.5 fps |
-| Change "Save the last…" straight from the camera screen, like any other camera setting | 🧪 |
-| "Keep going for…": carry on recording for a few seconds after the press, to catch what happens next | 🧪 |
+| Change "Save the last…" straight from the camera screen with the **Last N s** chip, like any other camera setting. It shows the clip size, for example "about 38 MB a clip" | 🧪 The chip shows on the S24+. Changing it hasn't been tested yet |
+| "Keep going for…" (the **+N s after** chip): carry on recording for a few seconds after the press, to catch what happens next | 🧪 |
 | **Save, keep watching**: save a clip without stopping the watch | 🧪 |
 | **Stop, don't save** | 🧪 |
 | Darken the screen while watching, to save battery and heat. Recording carries on | 🧪 |
@@ -88,6 +91,8 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Never deletes clips marked Keep, or videos from other apps | 🧪 Rules pass PC tests |
 
 ## Settings
+
+<img src="screenshots/settings.jpg" width="260" alt="Settings screen">
 
 | Feature | Status |
 |---|---|

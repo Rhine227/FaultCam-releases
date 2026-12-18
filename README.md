@@ -4,6 +4,14 @@ FaultCam is a free Android camera app for troubleshooting machines. It records a
 
 > **Early test version.** Some features have only been tested on a Galaxy S24+, and many haven't been tested on a real phone yet. That's what you're helping with. See [what works so far](FEATURES.md).
 
+<p>
+  <img src="screenshots/camera-fault-watch.jpg" width="280" alt="Camera screen in Fault Watch mode: 1080p, 240 fps, lens choice, Last 5 s, +0 s after, machine label, and the Start watching button">
+  &nbsp;
+  <img src="screenshots/settings.jpg" width="280" alt="Settings: auto-delete after 30 days, storage limit, quality, HEVC, volume button action, darken screen while watching, camera report">
+</p>
+
+*Left: the camera screen ready for Fault Watch at 1080p 240 fps. It will save the last 5 seconds (about 38 MB). Right: Settings.*
+
 ## Download
 
 **[⬇ Releases](https://github.com/Rhine227/FaultCam-releases/releases)**: open the newest one at the top, and under **Assets**, tap `FaultCam-X.Y.apk`.
