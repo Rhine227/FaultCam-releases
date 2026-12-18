@@ -1,0 +1,11 @@
+name: Idea or request
+description: Something FaultCam should do, or do differently
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Describe the job you're doing and what would make FaultCam better for it.
+    validations:
+      required: true

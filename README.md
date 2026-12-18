@@ -1,0 +1,52 @@
+# FaultCam: test builds
+
+FaultCam is a free Android camera app for troubleshooting machines. It records at the fastest frame rate your phone allows (up to 120 or 240 fps on some phones). **Fault Watch** keeps only the seconds before you press the button, and the slow-motion player steps through them frame by frame, so you can see exactly what jammed, slipped or sparked.
+
+> **Early test version.** Some features have only been tested on a Galaxy S24+, and many haven't been tested on a real phone yet. That's what you're helping with. See [what works so far](FEATURES.md).
+
+## Download
+
+**[⬇ Latest version](https://github.com/Rhine227/FaultCam-releases/releases/latest)**: under **Assets**, tap `FaultCam-X.Y.apk`.
+
+Needs Android 10 or newer.
+
+## Install
+
+1. Download the APK on your phone. Or download it on a PC and copy it over.
+2. Open it. Android will ask you to allow installs from your browser or file manager. Allow it for that app.
+3. **Samsung phones:** if the install is blocked, turn off **Settings › Security and privacy › Auto Blocker**, install, then turn it back on.
+4. Open FaultCam and allow **Camera** and **Microphone**. **Videos** is only needed for the "All phone videos" tab.
+
+**Updating:** install the new APK over the old one. Your clips and settings are kept. Don't uninstall first, unless a release note tells you to.
+
+## What to test
+
+1. **Camera screen:** pick the highest frame rate offered, then record about 10 seconds of something moving: a fan, a conveyor, a dropped object.
+2. **Fault Watch:** set "Save the last…" to 10 seconds, start watching, wait a minute, then press stop. You should get a clip of about 10 seconds.
+3. **Player:** play your clips at 1/8× and 1/16×, step frame by frame, try Trim and Slow-mo copy.
+4. **Library and settings:** anything you like.
+
+Pay attention to:
+- Whether the frame rate you chose is the one you get. The player shows the clip's real frame rate.
+- Brightness jumps when recording starts (known on 120 and 240 fps, see the [changelog](CHANGELOG.md)).
+- Error messages, freezes and crashes. Note what you pressed just before.
+- Anything confusing.
+
+## Report a problem or idea
+
+**[Open an issue](https://github.com/Rhine227/FaultCam-releases/issues/new/choose)**. You need a free GitHub account. Please include:
+- Phone model and Android version
+- FaultCam version (Settings › Version)
+- What you did, what you expected, and what happened
+- A screenshot or short screen recording if you can
+
+## Privacy
+
+FaultCam has **no internet permission**. It can't send anything anywhere. Your videos stay on your phone unless you share them yourself. No ads, no accounts, no tracking.
+
+## Documents
+
+- [FEATURES.md](FEATURES.md): every feature and how far it's been tested
+- [CHANGELOG.md](CHANGELOG.md): what changed in each version
+
+The source code is private while the app is being tested.

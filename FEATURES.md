@@ -1,0 +1,98 @@
+# FaultCam features
+
+FaultCam is a camera app for troubleshooting machines. Point it at a jam, a misfeed or a sticking valve and it records at the fastest frame rate your phone lets apps use. Fault Watch records all the time and keeps only the last few seconds, so you press one button right after the fault happens. The player then steps through the clip frame by frame, or plays it at down to 1/16 speed, so you can see what happened.
+
+- Android 10 or newer.
+- No internet permission. Nothing you record leaves the phone unless you share it yourself.
+- No ads, no accounts, no tracking.
+
+## How far each feature has been tested
+
+FaultCam is in early testing. Each feature below is marked with how far it has been checked:
+
+- ✅ **Works**: tested on a real phone (Galaxy S24+).
+- 🧪 **Built, not yet tested on a real phone**: the code is written, and some of it has passed automated tests on a PC. Please try it and report what happens.
+- ⚠️ **Known problem**: see the note under that feature.
+
+## Camera screen
+
+| Feature | Status |
+|---|---|
+| Live preview from the back cameras, with a lens picker (1×, zoom lenses) | ✅ |
+| Lists only the resolutions and frame rates this phone lets apps use: 30, 60, 120 or 240 fps where available | ✅ 120 and 240 at 1080p and 720p appear on the S24+ |
+| 1080p at 120 fps | ✅ Records at 118.5 fps. ⚠️ The picture darkens when recording starts: dark areas go darker, bright areas stay the same. Workaround: add light or raise Brightness |
+| 1080p and 720p at 240 fps | 🧪 Preview runs. One short Fault Watch clip saved at about 224 fps. Not yet tested properly |
+| Brightness (exposure) from −2 to +2. Darker also means less motion blur | 🧪 |
+| Tap to focus and set exposure on a spot. "Focus held ✕" releases it | 🧪 |
+| Pinch to zoom | 🧪 |
+| Torch (flash on constantly) | 🧪 |
+| Sound on or off | 🧪 |
+| Machine label: tag clips with the machine or line they came from | 🧪 |
+| Auto-stop: stop recording on its own after a set time | 🧪 |
+| Stops you starting a recording when less than 400 MB is free | 🧪 |
+| Warns when the phone is hot enough to drop frames | 🧪 |
+| Volume buttons and Bluetooth camera remotes can start and stop recording (your choice of action) | 🧪 |
+| Home-screen shortcuts: long-press the icon for **Fault Watch** or **Clips** | 🧪 |
+
+## Fault Watch
+
+Fault Watch records continuously but only holds on to the last few seconds. Press the button right after the fault and FaultCam saves just that part. You can't miss it, and the phone doesn't fill up with hours of video.
+
+| Feature | Status |
+|---|---|
+| Continuous recording into a rolling buffer, saving the last N seconds when you press stop | ✅ At 1080p 120, saved 15 s at 118.5 fps |
+| Change "Save the last…" straight from the camera screen, like any other camera setting | 🧪 |
+| "Keep going for…": carry on recording for a few seconds after the press, to catch what happens next | 🧪 |
+| **Save, keep watching**: save a clip without stopping the watch | 🧪 |
+| **Stop, don't save** | 🧪 |
+| Darken the screen while watching, to save battery and heat. Recording carries on | 🧪 |
+| Leaving the app while watching saves the buffer, so nothing is lost | 🧪 |
+| Short buffers stay in memory, so watching for hours doesn't wear the storage. Long ones use a temporary file | 🧪 Passes PC tests |
+| Saving copies the video without re-encoding it, so it's fast and loses no quality. A clip can start up to ½ s earlier than asked | 🧪 Passes PC tests |
+
+## Slow-motion player
+
+| Feature | Status |
+|---|---|
+| Plays FaultCam clips | ✅ |
+| Speeds 1/16×, 1/8×, 1/4×, 1/2×, 1× and 2× | 🧪 |
+| Step one frame back or forward, and a jog wheel for fine scrubbing | 🧪 |
+| Timeline scrubbing | 🧪 |
+| Jump to the moment the Fault Watch button was pressed | 🧪 |
+| Loop a marked section ("Loop from here" and "Loop to here") | 🧪 |
+| Sound plays at ½ speed and faster | 🧪 |
+| Zoom into the frame | 🧪 |
+| Trim to the marked part, saved as a new clip or replacing the original | 🧪 |
+| Slow-mo copy: export a slowed-down copy that any player or messaging app shows in slow motion. The copy has no sound | 🧪 |
+| Save the current frame as a picture, into the FaultCam album | 🧪 |
+| Label and note on each clip | 🧪 |
+| Share, and delete | 🧪 |
+| Opens videos from other apps: **Open with** or **Share to** FaultCam's "Slow-motion player" | 🧪 |
+
+## Clips library
+
+| Feature | Status |
+|---|---|
+| **FaultCam clips** and **All phone videos** tabs | 🧪 |
+| Filter by machine, by "Over 100 MB" or by "Older than 30 days" | 🧪 |
+| Sort by newest or by largest | 🧪 |
+| Select many clips and delete them together | 🧪 |
+| Star a clip as **Keep**: auto-clean never deletes it | 🧪 |
+
+## Keeping the phone from filling up
+
+| Feature | Status |
+|---|---|
+| Auto-clean: delete FaultCam clips after a set number of days, checked once a day and after a restart | 🧪 Rules pass PC tests |
+| Storage limit: over the limit, the oldest clips go first. Clips from the last few days are spared | 🧪 Rules pass PC tests |
+| Never deletes clips marked Keep, or videos from other apps | 🧪 Rules pass PC tests |
+
+## Settings
+
+| Feature | Status |
+|---|---|
+| Quality: Smaller files, Standard or More detail | 🧪 |
+| Space-saving format (HEVC): files about a third smaller. Turn it off if an older PC can't play your clips | 🧪 |
+| Camera report: every mode the phone's cameras report to apps. Use it if a frame rate you expect is missing | 🧪 |
+| Bring back removed camera modes. FaultCam stops offering a mode after it fails twice | 🧪 |
+| Shows a notice the next time you open the app after a crash | 🧪 |
