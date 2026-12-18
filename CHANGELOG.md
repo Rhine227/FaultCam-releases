@@ -11,6 +11,9 @@ Each version's number and Android `versionCode`. To update, install the new APK 
 - 1080p at 120 fps records: Fault Watch saved a 15 s clip at 118.5 fps, and it plays back in FaultCam.
 
 **Known problems**
+- **Video mode records nothing.** Pressing Record shows "The camera delivered no video". Use Fault Watch for now.
+- Pinch zoom shows a zoom number but doesn't zoom, at least at 240 fps. The 3× telephoto lens isn't offered.
+- Switching lenses many times in a row can leave the preview on a different lens from the one selected. Restart the app if this happens.
 - At 120 and 240 fps the picture darkens when recording starts. Before you record, the phone can expose each frame for up to 1/30 s. While recording, each frame gets at most 1/120 s, so dark areas get darker. A fix is planned. For now, add light or raise Brightness.
 - With version 1.0, the logs showed the preview running at only about 14 fps in 120 and 240 fps modes. Testing 1.3 showed no obvious problem, but nobody has measured it.
 

@@ -20,15 +20,16 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 
 | Feature | Status |
 |---|---|
-| Live preview, with a lens picker: each back lens (1× and 0.6× ultra-wide on the S24+) and the front cameras (**Front**, **Front 2**) | ✅ |
+| Live preview, with a lens picker: each back lens (1× and 0.6× ultra-wide on the S24+) and the front cameras (**Front**, **Front 2**) | ⚠️ Works, but the S24+'s 3× telephoto is missing. Once, after switching lenses many times, the preview showed a different lens from the one selected; restarting fixed it |
 | **Video** and **Fault Watch** modes, switched under the settings chips. **All clips** opens the library | ✅ |
+| **Video mode recording** | ⚠️ **Broken in 1.3**: pressing Record shows "The camera delivered no video" right away. Use Fault Watch for now |
 | Shows how much space recording takes and how long will fit, for example "About 462 MB a minute, room for 38 min" | ✅ Shown on the S24+ |
 | Lists only the resolutions and frame rates this phone lets apps use: 30, 60, 120 or 240 fps where available | ✅ 120 and 240 at 1080p and 720p appear on the S24+ |
 | 1080p at 120 fps | ✅ Records at 118.5 fps. ⚠️ The picture darkens when recording starts: dark areas go darker, bright areas stay the same. Workaround: add light or raise Brightness |
 | 1080p and 720p at 240 fps | 🧪 Preview runs. One short Fault Watch clip saved at about 224 fps. Not yet tested properly |
 | Brightness (the **Light** chip) from −2 to +2. Darker also means less motion blur | 🧪 |
 | Tap to focus and set exposure on a spot. "Focus held ✕" releases it | 🧪 |
-| Pinch to zoom | 🧪 |
+| Pinch to zoom | ⚠️ At 240 fps the zoom number changes but the picture doesn't zoom. Untested at lower frame rates |
 | Torch (flash on constantly) | 🧪 |
 | Sound on or off | 🧪 |
 | Machine label: tag clips with the machine or line they came from | 🧪 |
@@ -46,7 +47,7 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 
 | Feature | Status |
 |---|---|
-| Continuous recording into a rolling buffer, saving the last N seconds when you press stop | ✅ At 1080p 120, saved 15 s at 118.5 fps |
+| Continuous recording into a rolling buffer, saving the last N seconds when you press stop | ✅ At 1080p 120, saved 15 s at 118.5 fps. Working as intended in further testing |
 | Change "Save the last…" straight from the camera screen with the **Last N s** chip, like any other camera setting. It shows the clip size, for example "about 38 MB a clip" | 🧪 The chip shows on the S24+. Changing it hasn't been tested yet |
 | "Keep going for…" (the **+N s after** chip): carry on recording for a few seconds after the press, to catch what happens next | 🧪 |
 | **Save, keep watching**: save a clip without stopping the watch | 🧪 |
@@ -82,7 +83,7 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | **FaultCam clips** and **All phone videos** tabs | 🧪 |
 | Filter by machine, by "Over 100 MB" or by "Older than 30 days" | 🧪 |
 | Sort by newest or by largest | 🧪 |
-| Select many clips and delete them together | 🧪 |
+| Select many clips and delete them together | ✅ Deletes work. The Samsung gallery can keep showing deleted clips for a while |
 | Star a clip as **Keep**: auto-clean never deletes it | 🧪 |
 
 ## Keeping the phone from filling up
