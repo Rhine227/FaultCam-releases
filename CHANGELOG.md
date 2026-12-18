@@ -2,7 +2,26 @@
 
 Each version's number and Android `versionCode`. To update, install the new APK over the old one: your clips and settings are kept.
 
-## 1.3 (versionCode 4), December 17, 2026
+## 1.4 (versionCode 5), December 17, 2026
+
+**Tested on Galaxy S24+:** Video mode records and saves again (not every resolution and frame rate tried yet). Copy the report works.
+
+**Known problems**
+- Pinch zoom does nothing on the 1× camera. It works on 0.6× at every resolution and frame rate, up to about 8×. The camera report shows the 1× camera contains all three back lenses (ultra-wide, wide and 3× telephoto), so the telephoto will come with the zoom fix.
+- A slow-mo copy can contain the whole clip instead of the part being viewed. Being looked into.
+- The picture still darkens when recording starts at 120 and 240 fps.
+
+**Fixed**
+- **Video mode records again.** Sound reached the file writer before the first video key frame. The writer then started, found no video, and stopped with "The camera delivered no video". Sound from before the first key frame is now dropped (the clip starts at that frame anyway), and the writer waits for a key frame. The simulator now reproduces the 1.3 failure and passes with the fix.
+- Switching lenses quickly could open the next camera while the last one was still opening or closing, a likely cause of the preview showing the wrong lens. FaultCam now waits until the previous camera has closed, for up to 2 seconds.
+
+**New**
+- **Settings > Report a problem.** "Send a problem report" opens the share sheet with a report file attached. It holds FaultCam's own log, the phone model and Android version, the camera report, and FaultCam's lines from the system log. "Copy the report" puts it on the clipboard instead. FaultCam still has no internet access, so you choose where the report goes.
+- FaultCam keeps its own log file (about 1 MB, oldest lines dropped), so problems can be looked at without a PC or ADB. Crashes are written to it too.
+- **Zoom check:** after you pinch, FaultCam checks whether the camera really zoomed. If the camera ignores zoom in that mode, it says "This camera doesn't zoom at N fps" and stops showing a zoom number.
+- The camera report now lists the physical lenses behind each camera, to find out how the 3× telephoto can be reached.
+
+**More logging** around Video mode (first frame after Record, skipped frames, key frames, Stop), lens opening and switching, and zoom.
 
 **Fixed**
 - Undid the 1.2 preview change, which made the camera fail with "The camera stopped (error 4)" at 120 and 240 fps.

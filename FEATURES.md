@@ -20,16 +20,16 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 
 | Feature | Status |
 |---|---|
-| Live preview, with a lens picker: each back lens (1× and 0.6× ultra-wide on the S24+) and the front cameras (**Front**, **Front 2**) | ⚠️ Works, but the S24+'s 3× telephoto is missing. Once, after switching lenses many times, the preview showed a different lens from the one selected; restarting fixed it |
+| Live preview, with a lens picker: each back lens (1× and 0.6× ultra-wide on the S24+) and the front cameras (**Front**, **Front 2**) | ⚠️ Works, but the S24+'s 3× telephoto is missing: it sits inside the 1× camera and is reached by zooming, which doesn't work on 1× yet. Once, after switching lenses many times, the preview showed a different lens from the one selected; restarting fixed it |
 | **Video** and **Fault Watch** modes, switched under the settings chips. **All clips** opens the library | ✅ |
-| **Video mode recording** | ⚠️ **Broken in 1.3**: pressing Record shows "The camera delivered no video" right away. Use Fault Watch for now |
+| **Video mode recording** | ✅ Fixed in 1.4 and working on the S24+ (not every resolution and frame rate tried yet). In 1.3 it failed with "The camera delivered no video" |
 | Shows how much space recording takes and how long will fit, for example "About 462 MB a minute, room for 38 min" | ✅ Shown on the S24+ |
 | Lists only the resolutions and frame rates this phone lets apps use: 30, 60, 120 or 240 fps where available | ✅ 120 and 240 at 1080p and 720p appear on the S24+ |
 | 1080p at 120 fps | ✅ Records at 118.5 fps. ⚠️ The picture darkens when recording starts: dark areas go darker, bright areas stay the same. Workaround: add light or raise Brightness |
 | 1080p and 720p at 240 fps | 🧪 Preview runs. One short Fault Watch clip saved at about 224 fps. Not yet tested properly |
 | Brightness (the **Light** chip) from −2 to +2. Darker also means less motion blur | 🧪 |
 | Tap to focus and set exposure on a spot. "Focus held ✕" releases it | 🧪 |
-| Pinch to zoom | ⚠️ At 240 fps the zoom number changes but the picture doesn't zoom. Untested at lower frame rates |
+| Pinch to zoom | ⚠️ Works on the 0.6× camera at every resolution and frame rate, up to about 8×. Does nothing on the 1× camera. The 1× camera holds all three back lenses, so fixing its zoom will also bring the 3× telephoto |
 | Torch (flash on constantly) | 🧪 |
 | Sound on or off | 🧪 |
 | Machine label: tag clips with the machine or line they came from | 🧪 |
@@ -70,7 +70,7 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Sound plays at ½ speed and faster | 🧪 |
 | Zoom into the frame | 🧪 |
 | Trim to the marked part, saved as a new clip or replacing the original | 🧪 |
-| Slow-mo copy: export a slowed-down copy that any player or messaging app shows in slow motion. The copy has no sound | 🧪 |
+| Slow-mo copy: export a slowed-down copy that any player or messaging app shows in slow motion. The copy has no sound | ⚠️ Saved a copy of the whole clip when only part of it was being viewed. Being looked into |
 | Save the current frame as a picture, into the FaultCam album | 🧪 |
 | Label and note on each clip | 🧪 |
 | Share, and delete | 🧪 |
@@ -105,3 +105,4 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Camera report: every mode the phone's cameras report to apps. Use it if a frame rate you expect is missing | 🧪 |
 | Bring back removed camera modes. FaultCam stops offering a mode after it fails twice | 🧪 |
 | Shows a notice the next time you open the app after a crash | 🧪 |
+| **Report a problem** (1.4): send a report with FaultCam's log, the phone model and Android version and the camera report through the share sheet, or copy it. FaultCam keeps its own log file for this | ✅ Copy the report works |

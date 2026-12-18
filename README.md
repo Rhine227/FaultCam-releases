@@ -49,10 +49,11 @@ Pay attention to:
 - FaultCam version (Settings › Version)
 - What you did, what you expected, and what happened
 - A screenshot or short screen recording if you can
+- **The FaultCam report** (version 1.4 and newer): Settings › Report a problem › Send a problem report saves a text file with FaultCam's log, your phone model, Android version and camera details. Send it to yourself, then attach it to the issue. It contains no videos or personal files.
 
 ## Privacy
 
-FaultCam has **no internet permission**. It can't send anything anywhere. Your videos stay on your phone unless you share them yourself. No ads, no accounts, no tracking.
+FaultCam has **no internet permission**. It can't send anything anywhere. Your videos and problem reports stay on your phone unless you share them yourself. No ads, no accounts, no tracking.
 
 ## Documents
 
