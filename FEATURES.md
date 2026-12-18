@@ -25,14 +25,19 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 | **Video mode recording** | ✅ Fixed in 1.4 and working on the S24+ (not every resolution and frame rate tried yet). In 1.3 it failed with "The camera delivered no video" |
 | Shows how much space recording takes and how long will fit, for example "About 462 MB a minute, room for 38 min" | ✅ Shown on the S24+ |
 | Lists only the resolutions and frame rates this phone lets apps use: 30, 60, 120 or 240 fps where available | ✅ 120 and 240 at 1080p and 720p appear on the S24+ |
-| 1080p at 120 fps | ✅ Records at 118.5 fps. ⚠️ The picture darkens when recording starts: dark areas go darker, bright areas stay the same. Workaround: add light or raise Brightness |
-| 1080p and 720p at 240 fps | 🧪 Preview runs. One short Fault Watch clip saved at about 224 fps. Not yet tested properly |
+| 1080p and 720p at 120 fps | ✅ Records at 117 to 119 fps |
+| 1080p and 720p at 240 fps | ✅ Records at 236 to 240 fps (short Fault Watch clips, and a 15.7 s Video clip at 720p) |
+| The picture keeps the same brightness when recording starts at 120 and 240 fps (the preview shows what will be recorded) | ✅ Fixed in 1.7. Before, dark areas went darker as soon as recording started |
+| Recording starts on the button press, with no delay | ✅ From 1.7 |
 | Brightness (the **Light** chip) from −2 to +2. Darker also means less motion blur | 🧪 |
 | Tap to focus and set exposure on a spot. "Focus held ✕" releases it | 🧪 |
-| Pinch to zoom | ⚠️ 1×: zooms 1× to 10× at 30 and 60 fps, but not at 120 and 240 fps (the number changes, the picture doesn't). 0.6×: works at every frame rate, up to 8×. The 3× telephoto is inside the 1× camera and is reached through its zoom |
+| Pinch to zoom | ✅ 1×: 1× to 10× at 30 and 60 fps, going through the 3× telephoto. 0.6×: up to 8× at every frame rate. ⚠️ 1× can't zoom at 120 and 240 fps: the S24+ blocks it for apps, so from 1.6 FaultCam says so when you pinch |
 | Torch (flash on constantly) | 🧪 |
 | Sound on or off | 🧪 |
 | Machine label: tag clips with the machine or line they came from | 🧪 |
+| Each fresh start begins with no label. Pressing Record or Start watching without one asks for it first: a saved label, a new one, or Skip (Settings: **Ask for a machine label before recording**, on by default) | ✅ From 1.7 |
+| Settings › **Manage machine labels**: rename or remove saved labels. Clips keep their label | ✅ From 1.7 |
+| Settings › **Open in**: Fault Watch (default), Video, or the mode used last | ✅ From 1.7 |
 | Auto-stop: stop recording on its own after a set time (the **No time limit** chip in Video mode) | 🧪 |
 | Stops you starting a recording when less than 400 MB is free | 🧪 |
 | Warns when the phone is hot enough to drop frames | 🧪 |

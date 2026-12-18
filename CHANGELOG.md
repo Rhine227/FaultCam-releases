@@ -2,6 +2,30 @@
 
 Each version's number and Android `versionCode`. To update, install the new APK over the old one: your clips and settings are kept.
 
+## 1.7 (versionCode 8), December 18, 2026
+
+**Tested on Galaxy S24+:** no darkening when recording starts. Fault Watch saved at 720p and 1080p, at 120 fps (117–119 fps) and 240 fps (236–240 fps). Recording now starts on the press: the first saved frame is from about 50 ms before it (1.4 took about 340 ms after). Opens in Fault Watch, and the label flow works.
+
+Also includes the 1.5 and 1.6 changes below, which were only released as test builds.
+
+- **The picture no longer darkens when recording starts at 120 and 240 fps.** In those modes the camera now runs at the fixed recording frame rate from the moment the preview opens, with the video encoder attached and its frames thrown away until you press Record. Preview and recording now use the same exposure limit, so the preview shows how dark the clip will really be. In dim light the preview may look darker than before, and the phone may run a little warmer while the camera screen is open. Recording starts sooner.
+- **Opens in Fault Watch** by default. Settings › Starting up › Open in: Fault Watch, Video, or the mode used last.
+- **Machine labels:** a fresh start of FaultCam begins with no label. With **Ask for a machine label before recording** (on by default), pressing Record or Start watching without a label first asks which machine it is: pick a saved label, add a new one, or skip. Skip holds until FaultCam is started fresh.
+- **Settings › Manage machine labels:** rename or remove saved labels. Clips keep the label they were saved with. Up to 50 labels are kept (was 12).
+
+## 1.6 (versionCode 7), December 18, 2026, test build
+
+- **No zoom on the 1× camera at 120 and 240 fps.** Tested in 1.4 and 1.5: the S24+ ignores both the zoom ratio and cropping on that camera in slow-motion modes, while reporting the zoom as done. Pinching now shows "The 1× camera can't zoom at 240 fps on this phone" instead of a zoom number that does nothing. Zoom still works on 1× at 30 and 60 fps (up to 10×, through the 3× telephoto) and on 0.6× at every frame rate.
+- Removed the 1.5 test switch "zoom by cropping" and the automatic crop fallback, since neither helped.
+
+## 1.5 (versionCode 6), December 18, 2026, test build
+
+Tested on the S24+: neither the zoom ratio nor cropping zooms the 1× camera at 120 or 240 fps. Superseded by 1.6.
+
+- **Zoom on the 1× camera:** if the camera ignores the zoom ratio, FaultCam now falls back to cropping the picture. **Settings › Test: zoom by cropping** forces cropping, for comparison. The log now records which physical lens the 1× camera is using after each zoom.
+- **Copy the report** now keeps FaultCam's own log. In 1.4 the clipboard cut kept only system messages. The system log in the shared file now has warnings and errors only, and FaultCam's log comes last.
+- Trim and slow-mo copy log the range they copy. (The reported whole-clip slow-mo copy turned out to be correct: 5 s at 240 fps plays for 40 s at 30 fps.)
+
 ## 1.4 (versionCode 5), December 17, 2026
 
 **Tested on Galaxy S24+:** Video mode records and saves again (not every resolution and frame rate tried yet). Copy the report works.
@@ -21,6 +45,8 @@ Each version's number and Android `versionCode`. To update, install the new APK 
 - The camera report now lists the physical lenses behind each camera, to find out how the 3× telephoto can be reached.
 
 **More logging** around Video mode (first frame after Record, skipped frames, key frames, Stop), lens opening and switching, and zoom.
+
+## 1.3 (versionCode 4), December 17, 2026
 
 **Fixed**
 - Undid the 1.2 preview change, which made the camera fail with "The camera stopped (error 4)" at 120 and 240 fps.

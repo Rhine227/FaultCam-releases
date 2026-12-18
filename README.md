@@ -38,7 +38,7 @@ Needs Android 10 or newer.
 
 Pay attention to:
 - Whether the frame rate you chose is the one you get. The player shows the clip's real frame rate.
-- Brightness jumps when recording starts (known on 120 and 240 fps, see the [changelog](CHANGELOG.md)).
+- Brightness changing when recording starts. Fixed in 1.7 on the Galaxy S24+; please tell us if it still happens on your phone.
 - Error messages, freezes and crashes. Note what you pressed just before.
 - Anything confusing.
 
