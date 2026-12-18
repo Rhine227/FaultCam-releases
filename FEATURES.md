@@ -16,28 +16,31 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 
 ## Camera screen
 
-<img src="screenshots/camera-fault-watch.jpg" width="260" alt="Camera screen in Fault Watch mode">
+<img src="screenshots/camera-video.jpg" width="240" alt="Camera screen in Video mode"> &nbsp; <img src="screenshots/camera-lenses.jpg" width="240" alt="Camera chips scrolled to show the lenses Front, Front 2 and the Light setting">
 
 | Feature | Status |
 |---|---|
-| Live preview, with a lens picker: each back lens (1×, 0.6× ultra-wide and so on) and the front cameras | ✅ |
+| Live preview, with a lens picker: each back lens (1× and 0.6× ultra-wide on the S24+) and the front cameras (**Front**, **Front 2**) | ✅ |
 | **Video** and **Fault Watch** modes, switched under the settings chips. **All clips** opens the library | ✅ |
+| Shows how much space recording takes and how long will fit, for example "About 462 MB a minute, room for 38 min" | ✅ Shown on the S24+ |
 | Lists only the resolutions and frame rates this phone lets apps use: 30, 60, 120 or 240 fps where available | ✅ 120 and 240 at 1080p and 720p appear on the S24+ |
 | 1080p at 120 fps | ✅ Records at 118.5 fps. ⚠️ The picture darkens when recording starts: dark areas go darker, bright areas stay the same. Workaround: add light or raise Brightness |
 | 1080p and 720p at 240 fps | 🧪 Preview runs. One short Fault Watch clip saved at about 224 fps. Not yet tested properly |
-| Brightness (exposure) from −2 to +2. Darker also means less motion blur | 🧪 |
+| Brightness (the **Light** chip) from −2 to +2. Darker also means less motion blur | 🧪 |
 | Tap to focus and set exposure on a spot. "Focus held ✕" releases it | 🧪 |
 | Pinch to zoom | 🧪 |
 | Torch (flash on constantly) | 🧪 |
 | Sound on or off | 🧪 |
 | Machine label: tag clips with the machine or line they came from | 🧪 |
-| Auto-stop: stop recording on its own after a set time | 🧪 |
+| Auto-stop: stop recording on its own after a set time (the **No time limit** chip in Video mode) | 🧪 |
 | Stops you starting a recording when less than 400 MB is free | 🧪 |
 | Warns when the phone is hot enough to drop frames | 🧪 |
 | Volume buttons and Bluetooth camera remotes can start and stop recording (your choice of action) | 🧪 |
 | Home-screen shortcuts: long-press the icon for **Fault Watch** or **Clips** | 🧪 |
 
 ## Fault Watch
+
+<img src="screenshots/camera-fault-watch.jpg" width="240" alt="Camera screen in Fault Watch mode">
 
 Fault Watch records continuously but only holds on to the last few seconds. Press the button right after the fault and FaultCam saves just that part. You can't miss it, and the phone doesn't fill up with hours of video.
 
