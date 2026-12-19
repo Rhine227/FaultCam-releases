@@ -88,8 +88,12 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | **FaultCam clips** and **All phone videos** tabs | 🧪 |
 | Filter by machine, by "Over 100 MB" or by "Older than 30 days" | 🧪 |
 | Sort by newest or by largest | 🧪 |
-| Select many clips and delete them together | ✅ Deletes work. The Samsung gallery can keep showing deleted clips for a while |
-| Star a clip as **Keep**: auto-clean never deletes it | 🧪 |
+| Select many clips and delete them together | ✅ Deletes work. Before 1.8 the Samsung gallery could keep showing deleted clips for a while; new clips are no longer in the gallery |
+| **Private storage** (1.8): clips stay inside FaultCam, apart from the phone's gallery | ✅ |
+| Star a clip as **Keep**: auto-clean never deletes it | ✅ Starring works; auto-clean itself not yet seen on the phone |
+| **Share › Save a copy to the phone** (1.8): copies clips to DCIM › FaultCam › the machine's folder. The clip stays in FaultCam | ✅ |
+| Settings › **Export all clips** (1.8): copies every clip out, for a PC, a new phone or before uninstalling | ✅ |
+| Clips are deleted if FaultCam is uninstalled or its storage is cleared. Export first | By design (1.8) |
 
 ## Keeping the phone from filling up
 
@@ -97,7 +101,8 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 |---|---|
 | Auto-clean: delete FaultCam clips after a set number of days, checked once a day and after a restart | 🧪 Rules pass PC tests |
 | Storage limit: over the limit, the oldest clips go first. Clips from the last few days are spared | 🧪 Rules pass PC tests |
-| Never deletes clips marked Keep, or videos from other apps | 🧪 Rules pass PC tests |
+| Never deletes clips marked Keep, copies saved to the phone, or videos from other apps | 🧪 Rules pass PC tests |
+| Deletes leftovers of recordings cut short by a crash or a flat battery | 🧪 Built in 1.8 |
 
 ## Settings
 

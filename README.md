@@ -27,7 +27,7 @@ Needs Android 10 or newer.
 3. **Samsung phones:** if the install is blocked, turn off **Settings › Security and privacy › Auto Blocker**, install, then turn it back on.
 4. Open FaultCam and allow **Camera** and **Microphone**. **Videos** is only needed for the "All phone videos" tab.
 
-**Updating:** install the new APK over the old one. Your clips and settings are kept. Don't uninstall first, unless a release note tells you to.
+**Updating:** install the new APK over the old one. Your clips and settings are kept. Don't uninstall first: since 1.8 your clips live inside FaultCam, and uninstalling deletes them. To keep copies, use **Settings › Export all clips** first.
 
 ## What to test
 

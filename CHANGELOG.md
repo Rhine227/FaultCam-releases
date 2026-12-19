@@ -2,6 +2,19 @@
 
 Each version's number and Android `versionCode`. To update, install the new APK over the old one: your clips and settings are kept.
 
+## 1.8 (versionCode 9), December 18, 2026
+
+**Tested on Galaxy S24+:** clips stay out of the gallery; Keep, Share, Save a copy, Export all (with Stop, and skipping clips copied before), trim and slow-mo copies all work. Recording unchanged: 240 fps Fault Watch saved at 239.7 fps.
+
+- **Private storage.** New clips stay inside FaultCam, apart from the phone's gallery, so work videos no longer mix with personal ones. Deleting a clip removes it straight away.
+- **Keep** (the star) protects a clip from auto-clean, as before. The clip stays in FaultCam.
+- **Share › Save a copy to the phone**, in the player and the library: copies clips to DCIM › FaultCam › the machine's folder (or Unlabelled), where a PC or phone backup can reach them. The clip stays in FaultCam. Copying the same clip again is skipped.
+- **Settings › Export all clips:** copies every clip out the same way, for a PC, a new phone, or before uninstalling. Clips exported before are skipped.
+- **Clips are deleted if FaultCam is uninstalled** or its storage is cleared, and they don't move to a new phone by themselves. Export first. The library explains this the first time you open it, and so does Settings › Where clips are kept.
+- Clips from before 1.8 stay where they are, in DCIM › FaultCam, and still show in FaultCam's list.
+- Pictures saved from the player go to DCIM › FaultCam › the machine's folder.
+- Recordings cut short by a crash or a flat battery no longer leave broken files behind.
+
 ## 1.7 (versionCode 8), December 18, 2026
 
 **Tested on Galaxy S24+:** no darkening when recording starts. Fault Watch saved at 720p and 1080p, at 120 fps (117–119 fps) and 240 fps (236–240 fps). Recording now starts on the press: the first saved frame is from about 50 ms before it (1.4 took about 340 ms after). Opens in Fault Watch, and the label flow works.
