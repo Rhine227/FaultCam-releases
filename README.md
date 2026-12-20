@@ -45,11 +45,11 @@ Pay attention to:
 
 ## Report a problem or idea
 
-**Email reports to r.crabtree.freelance@gmail.com.** No account needed.
+**Email reports to rhine0227@gmail.com.** No account needed.
 
 1. In FaultCam, open **Settings › Report a problem › Send a problem report**.
 2. Type what you were doing and what went wrong.
-3. Your email app opens with the address, subject and report file filled in (since 1.11). Tap send. On older versions, pick your email app and send it to **r.crabtree.freelance@gmail.com**.
+3. Your email app opens with the address, subject and report file filled in (since 1.12). Tap send. On older versions, pick your email app and send it to **rhine0227@gmail.com**.
 
 Use Send, not Copy: Copy only gives a short summary. The report holds FaultCam's log, your phone model, Android version and camera details. It contains no videos, photos or personal files.
 
