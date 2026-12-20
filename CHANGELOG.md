@@ -2,6 +2,14 @@
 
 Each version's number and Android `versionCode`. To update, install the new APK over the old one: your clips and settings are kept.
 
+## 1.11 (versionCode 12), December 20, 2026, test build
+
+Not yet tested on a phone.
+
+- **Clips that wouldn't play on some budget phones and tablets now play.** On a Galaxy Tab A9+, 120 fps clips recorded fine but the player said the device couldn't decode them. The player now tries a less demanding decoder, then Android's own software decoder, before giving up. Slow motion and frame stepping are unchanged.
+- **Sending a report is one tap to an email.** Settings › Report a problem › Send a problem report opens your email app with the address (r.crabtree.freelance@gmail.com), subject and report file filled in. Type what happened and press Send. If there's no email app, the share sheet opens as before.
+- **Copy now copies a short summary** that fits the clipboard (phone, version, camera modes and the latest problems). Use Send for the full report.
+
 ## 1.10 (versionCode 11), December 19, 2026
 
 **Tested on Galaxy S24+:** labels with dots, last-used machine first, hold to discard, Undo, the camera-stopped card, trim on a Samsung video, and smooth slow motion all work. Swiping FaultCam away while it saved a 1080p 240 clip, in Fault Watch and in Video mode, still saved the whole clip. Not yet tested: an hour-long heat run.
