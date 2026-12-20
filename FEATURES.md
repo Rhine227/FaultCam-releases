@@ -21,7 +21,7 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 | Feature | Status |
 |---|---|
 | Live preview, with a lens picker: each back lens (1× and 0.6× ultra-wide on the S24+) and the front cameras (**Front**, **Front 2**) | ⚠️ Works. The S24+'s 3× telephoto has no button of its own: it sits inside the 1× camera and is reached by zooming 1× to 3× or more (at 30 and 60 fps). Once, after switching lenses many times, the preview showed a different lens from the one selected; restarting fixed it |
-| **Video** and **Fault Watch** modes, switched under the settings chips. **All clips** opens the library | ✅ |
+| **Video** and **Fault Watch** modes, switched under the settings chips. **Clips** opens the library | ✅ |
 | **Video mode recording** | ✅ Fixed in 1.4 and working on the S24+ (not every resolution and frame rate tried yet). In 1.3 it failed with "The camera delivered no video" |
 | Shows how much space recording takes and how long will fit, for example "About 462 MB a minute, room for 38 min" | ✅ Shown on the S24+ |
 | Lists only the resolutions and frame rates this phone lets apps use: 30, 60, 120 or 240 fps where available | ✅ 120 and 240 at 1080p and 720p appear on the S24+ |
@@ -29,18 +29,23 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 | 1080p and 720p at 240 fps | ✅ Records at 236 to 240 fps (short Fault Watch clips, and a 15.7 s Video clip at 720p) |
 | The picture keeps the same brightness when recording starts at 120 and 240 fps (the preview shows what will be recorded) | ✅ Fixed in 1.7. Before, dark areas went darker as soon as recording started |
 | Recording starts on the button press, with no delay | ✅ From 1.7 |
-| Brightness (the **Light** chip) from −2 to +2. Darker also means less motion blur | 🧪 |
+| Brightness (the **Brightness** chip) from −2 to +2. Darker also means less motion blur | 🧪 |
 | Tap to focus and set exposure on a spot. "Focus held ✕" releases it | 🧪 |
 | Pinch to zoom | ✅ 1×: 1× to 10× at 30 and 60 fps, going through the 3× telephoto. 0.6×: up to 8× at every frame rate. ⚠️ 1× can't zoom at 120 and 240 fps: the S24+ blocks it for apps, so from 1.6 FaultCam says so when you pinch |
 | Torch (flash on constantly) | 🧪 |
 | Sound on or off | 🧪 |
 | Machine label: tag clips with the machine or line they came from | 🧪 |
+| The machine picker lists the machine used last first, marked "(last used)" | ✅ Works on the S24+ (1.10) |
+| Labels with dots or odd characters ("Pump 3...", emoji, no-break spaces) give clips that show in the list, with tidy file names | ✅ Works on the S24+ (1.10): "Pump 3..." clips from 1.9 show and play again |
 | Each fresh start begins with no label. Pressing Record or Start watching without one asks for it first: a saved label, a new one, or Skip (Settings: **Ask for a machine label before recording**, on by default) | ✅ From 1.7 |
 | Settings › **Manage machine labels**: rename or remove saved labels. Clips keep their label | ✅ From 1.7 |
 | Settings › **Open in**: Fault Watch (default), Video, or the mode used last | ✅ From 1.7 |
 | Auto-stop: stop recording on its own after a set time (the **No time limit** chip in Video mode) | 🧪 |
 | Stops you starting a recording when less than 400 MB is free | 🧪 |
 | Warns when the phone is hot enough to drop frames | 🧪 |
+| **Problem cards**: low storage, a very hot phone, the camera stopped (**Try again**), a camera mode that failed, and a recording that stopped early stay on a red card under the top bar until you tap OK or the problem is fixed | ✅ The camera-stopped card and Try again work on the S24+. 🧪 The other cards |
+| **Undo** after **Delete** on the Saved card: the clip is kept for 6 s in case you change your mind | ✅ Works on the S24+ (1.10) |
+| If storage runs out during a recording, what was already recorded is kept and you're told how many seconds were saved | 🧪 New in 1.10. Passes PC tests |
 | Volume buttons and Bluetooth camera remotes can start and stop recording (your choice of action) | 🧪 |
 | Home-screen shortcuts: long-press the icon for **Fault Watch** or **Clips** | 🧪 |
 
@@ -54,11 +59,12 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 |---|---|
 | Continuous recording into a rolling buffer, saving the last N seconds when you press stop | ✅ At 1080p 120, saved 15 s at 118.5 fps. Working as intended in further testing |
 | Change "Save the last…" straight from the camera screen with the **Last N s** chip, like any other camera setting. It shows the clip size, for example "about 38 MB a clip" | 🧪 The chip shows on the S24+. Changing it hasn't been tested yet |
-| "Keep going for…" (the **+N s after** chip): carry on recording for a few seconds after the press, to catch what happens next | 🧪 |
+| "Keep going for…" (the **+N s after** chip, which reads **No extra time** when off): carry on recording for a few seconds after the press, to catch what happens next | 🧪 |
 | **Save, keep watching**: save a clip without stopping the watch | 🧪 |
-| **Stop, don't save** | 🧪 |
+| **Hold to discard**: while watching, hold the left button for 1 second to stop without saving. A red ring fills while you hold. A tap only shows a hint | ✅ Works on the S24+ (1.10) |
 | Darken the screen while watching, to save battery and heat. Recording carries on | 🧪 |
-| Leaving the app while watching saves the buffer, so nothing is lost | 🧪 |
+| Leaving the app while watching saves the buffer, so nothing is lost | ✅ Works on the S24+: swiped away at 1080p 240, 30 s saved |
+| **Save service**: swiping FaultCam away, or the phone closing it, while a clip is still saving no longer cuts the save off. A "Saving fault clip" service finishes it (the notice may stay hidden on Android 13 and newer) | ✅ Works on the S24+ (1.10): Fault Watch and Video mode at 1080p 240, swiped away while saving |
 | Short buffers stay in memory, so watching for hours doesn't wear the storage. Long ones use a temporary file | 🧪 Passes PC tests |
 | Saving copies the video without re-encoding it, so it's fast and loses no quality. A clip can start up to ½ s earlier than asked | 🧪 Passes PC tests |
 
@@ -68,13 +74,14 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 |---|---|
 | Plays FaultCam clips | ✅ |
 | Speeds 1/16×, 1/8×, 1/4×, 1/2×, 1× and 2× | 🧪 |
+| Slow motion shows every frame: at ¼ speed and slower no frame is skipped, even when the phone is busy | ✅ Smooth on the S24+ (1.10) |
 | Step one frame back or forward, and a jog wheel for fine scrubbing | 🧪 |
 | Timeline scrubbing | 🧪 |
 | Jump to the moment the Fault Watch button was pressed | 🧪 |
 | Loop a marked section ("Loop from here" and "Loop to here") | 🧪 |
 | Sound plays at ½ speed and faster | 🧪 |
 | Zoom into the frame | 🧪 |
-| Trim to the marked part, saved as a new clip or replacing the original | ✅ Works on the S24+ |
+| Trim to the marked part, saved as a new clip or replacing the original | ✅ Works on the S24+. From 1.10, other apps' videos only offer "Save as a new clip" (checked on a Samsung video) |
 | Slow-mo copy: export a slowed-down copy that any player or messaging app shows in slow motion. The copy has no sound | ✅ Works with and without loop marks on the S24+ |
 | Save the current frame as a picture, into the FaultCam album | 🧪 |
 | Label and note on each clip | 🧪 |
@@ -102,7 +109,9 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Auto-clean: delete FaultCam clips after a set number of days, checked once a day and after a restart | 🧪 Rules pass PC tests |
 | Storage limit: over the limit, the oldest clips go first. Clips from the last few days are spared | 🧪 Rules pass PC tests |
 | Never deletes clips marked Keep, copies saved to the phone, or videos from other apps | 🧪 Rules pass PC tests |
-| Deletes leftovers of recordings cut short by a crash or a flat battery | 🧪 Built in 1.8 |
+| Deletes leftovers of recordings cut short by a crash or a flat battery: only files that can't be played and haven't been written to for an hour, never a file still being written | 🧪 Built in 1.8, made safer in 1.10 |
+| **Recovered clips come back starred**: a playable clip missing from FaultCam's list (after a crash or a reset of the list) is added back, starred as Keep, so auto-clean can't remove it | 🧪 New in 1.10. Worked on an emulator |
+| Changing auto-clean in Settings doesn't freeze the screen | 🧪 New in 1.10 |
 
 ## Settings
 

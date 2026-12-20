@@ -41,15 +41,19 @@ Pay attention to:
 - Brightness changing when recording starts. Fixed in 1.7 on the Galaxy S24+; please tell us if it still happens on your phone.
 - Error messages, freezes and crashes. Note what you pressed just before.
 - Anything confusing.
+- **Budget phones and tablets:** if a 120 fps clip records but won't play, please send a report. A fix for this is coming in 1.11.
 
 ## Report a problem or idea
 
-**[Open an issue](https://github.com/Rhine227/FaultCam-releases/issues/new/choose)**. You need a free GitHub account. Please include:
-- Phone model and Android version
-- FaultCam version (Settings › Version)
-- What you did, what you expected, and what happened
-- A screenshot or short screen recording if you can
-- **The FaultCam report** (version 1.4 and newer): Settings › Report a problem › Send a problem report saves a text file with FaultCam's log, your phone model, Android version and camera details. Send it to yourself, then attach it to the issue. It contains no videos or personal files.
+**Email reports to r.crabtree.freelance@gmail.com.** No account needed.
+
+1. In FaultCam, open **Settings › Report a problem › Send a problem report**.
+2. Type what you were doing and what went wrong.
+3. Pick your email app (Gmail, Samsung Email, Outlook…) and send it to **r.crabtree.freelance@gmail.com**. The report is attached as a text file.
+
+Please don't use "Copy": the report is usually too long to paste. The report holds FaultCam's log, your phone model, Android version and camera details. It contains no videos, photos or personal files.
+
+Ideas and questions are welcome at the same address. If you have a GitHub account you can also [open an issue](https://github.com/Rhine227/FaultCam-releases/issues/new/choose).
 
 ## Privacy
 

@@ -2,6 +2,34 @@
 
 Each version's number and Android `versionCode`. To update, install the new APK over the old one: your clips and settings are kept.
 
+## 1.10 (versionCode 11), December 19, 2026
+
+**Tested on Galaxy S24+:** labels with dots, last-used machine first, hold to discard, Undo, the camera-stopped card, trim on a Samsung video, and smooth slow motion all work. Swiping FaultCam away while it saved a 1080p 240 clip, in Fault Watch and in Video mode, still saved the whole clip. Not yet tested: an hour-long heat run.
+
+This release is about never losing a clip. It also includes the 1.9 changes below.
+
+- **Clips with dots in the machine label are back.** A label like "Pump 3..." made clips that saved but never showed in the list. They show and play again, and new ones are saved with a tidier name. Copies saved to the phone go to a folder without the trailing dots ("Pump 3"), so a PC can copy it.
+- **Leaving FaultCam while a clip is saving no longer cuts the save off.** Swiping FaultCam away, or the phone closing it, while Fault Watch is saving or a recording is still being written: a "Saving fault clip" service finishes the clip first. The notice may not show on Android 13 and newer; the save still runs.
+- **If storage runs out in the middle of a recording, what was already recorded is kept** and you're told how many seconds were saved. Before, the whole clip was lost.
+- **Clips are no longer deleted by mistake at start-up.** FaultCam only clears away files that can't be played (a recording cut short by a crash or a flat battery) and that haven't been written to for an hour. A playable clip that was missing from FaultCam's list is added back, starred as Keep, so auto-clean can't remove it. You can unstar it.
+- **Discarding the Fault Watch buffer takes a 1 second hold** on the left button ("Hold to discard"). A red ring fills while you hold. A tap only shows a hint, so a bump can't throw away a fault.
+- **Delete on the Saved card can be undone** for 6 seconds.
+- **Problems stay on screen until you dismiss them or they're fixed,** on a red card under the top bar: low storage, the phone very hot, the camera stopped (with Try again), a camera mode that failed, and a recording that stopped early.
+- **The machine picker lists the machine you used last first,** marked "(last used)".
+- **Trim never offers to replace another app's video.** For videos from the phone's own camera or other apps, only "Save as a new clip" is offered.
+- **Slow motion no longer skips frames** at ¼ speed and slower.
+- **Fixed: a blank machine label** could appear in the label list after FaultCam restarted. Old blank entries are cleared away by themselves.
+- **Fixed: odd characters in file names.** Emoji such as ⚠️, no-break spaces and other invisible characters no longer leave hidden characters or double underscores in clip names.
+- Changing auto-clean in Settings no longer freezes the screen while FaultCam checks the clips.
+- Wording: **Brightness** (was Light), **No extra time** (was +0 s after), **No machine**, **Clips** (was All clips), **Torch** for TalkBack.
+
+## 1.9 (versionCode 10), December 18, 2026, test build
+
+Not yet tested on a phone.
+
+- **The player's red flag now says "Fault"** under it. It jumps to the moment you pressed the button in Fault Watch, which is also the red flag on the timeline. Long-press it for a reminder of what it does.
+- **Messages at the top of the camera screen no longer get cut off.** They can now use two lines. The zoom message is also shorter: "1× camera can't zoom at 240 fps".
+
 ## 1.8 (versionCode 9), December 18, 2026
 
 **Tested on Galaxy S24+:** clips stay out of the gallery; Keep, Share, Save a copy, Export all (with Stop, and skipping clips copied before), trim and slow-mo copies all work. Recording unchanged: 240 fps Fault Watch saved at 239.7 fps.
