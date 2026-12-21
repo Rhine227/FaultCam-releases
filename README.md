@@ -2,7 +2,7 @@
 
 FaultCam is a free Android camera app for troubleshooting machines. It records at the fastest frame rate your phone allows (up to 120 or 240 fps on some phones). **Fault Watch** keeps only the seconds before you press the button, and the slow-motion player steps through them frame by frame, so you can see exactly what jammed, slipped or sparked.
 
-> **Early test version.** Some features have only been tested on a Galaxy S24+, and many haven't been tested on a real phone yet. That's what you're helping with. See [what works so far](FEATURES.md).
+> **Early test version.** Most testing so far is on a Galaxy S24+, with a first check on a Galaxy Tab A9+, and some features haven't been tested on a real phone yet. That's what you're helping with. See [what works so far](FEATURES.md).
 
 <p>
   <img src="screenshots/camera-video.jpg" width="240" alt="Camera screen in Video mode at 1080p 240 fps, showing about 462 MB a minute and room for 38 minutes">
@@ -41,7 +41,7 @@ Pay attention to:
 - Brightness changing when recording starts. Fixed in 1.7 on the Galaxy S24+; please tell us if it still happens on your phone.
 - Error messages, freezes and crashes. Note what you pressed just before.
 - Anything confusing.
-- **Budget phones and tablets:** 1.11 adds a fallback so 120 fps clips should now play. Please tell us whether they do, and whether their thumbnails show in Clips.
+- **Budget phones and tablets:** since 1.11, 120 fps clips also play on devices whose video decoder refuses fast clips. Tested on a Galaxy Tab A9+. If a clip won't play on yours, please send a report.
 
 ## Report a problem or idea
 

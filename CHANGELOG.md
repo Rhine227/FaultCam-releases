@@ -5,10 +5,11 @@ Each version's number and Android `versionCode`. To update, install the new APK 
 ## 1.12 (versionCode 13), December 20, 2026, hot fix
 
 - **Reports go to the right inbox.** Send a problem report now addresses rhine0227@gmail.com. 1.11 filled in an old address.
+- Tested on a Galaxy S24+ (1080p 240: record, play, trim) and a Galaxy Tab A9+ (480p 120: smooth playback, thumbnails show). Reports sent from both arrived.
 
-## 1.11 (versionCode 12), December 20, 2026, test build
+## 1.11 (versionCode 12), December 20, 2026
 
-Not yet tested on a phone.
+Tested as part of 1.12, which replaced it the same day.
 
 - **Clips that wouldn't play on some budget phones and tablets now play.** On a Galaxy Tab A9+, 120 fps clips recorded fine but the player said the device couldn't decode them. The player now tries a less demanding decoder, then Android's own software decoder, before giving up. Slow motion and frame stepping are unchanged.
 - **Sending a report is one tap to an email.** Settings › Report a problem › Send a problem report opens your email app with the address, subject and report file filled in. Type what happened and press Send. If there's no email app, the share sheet opens as before.

@@ -76,7 +76,7 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Speeds 1/16×, 1/8×, 1/4×, 1/2×, 1× and 2× | 🧪 |
 | Slow motion shows every frame: at ¼ speed and slower no frame is skipped, even when the phone is busy | ✅ Smooth on the S24+ (1.10) |
 | Step one frame back or forward, and a jog wheel for fine scrubbing | 🧪 |
-| Plays on budget phones and tablets whose video decoder refuses fast clips: falls back to a plainer decoder, then a software one | 🧪 New in 1.11. Passes PC tests (fixes 120 fps clips not playing on a Galaxy Tab A9+) |
+| Plays on budget phones and tablets whose video decoder refuses fast clips: falls back to a plainer decoder, then a software one | ✅ Tested on a Galaxy Tab A9+ (1.12): 480p 120 clips play smoothly and show thumbnails |
 | Timeline scrubbing | 🧪 |
 | Jump to the moment the Fault Watch button was pressed | 🧪 |
 | Loop a marked section ("Loop from here" and "Loop to here") | 🧪 |
@@ -125,4 +125,4 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Camera report: every mode the phone's cameras report to apps. Use it if a frame rate you expect is missing | 🧪 |
 | Bring back removed camera modes. FaultCam stops offering a mode after it fails twice | 🧪 |
 | Shows a notice the next time you open the app after a crash | 🧪 |
-| **Report a problem** (1.4): send a report with FaultCam's log, the phone model and Android version and the camera report. From 1.11 Send opens an email to the tester inbox with everything filled in, and Copy copies a short summary. FaultCam keeps its own log file for this | ✅ Sending works (1.10). 🧪 The 1.11 email and summary |
+| **Report a problem** (1.4): send a report with FaultCam's log, the phone model and Android version and the camera report. From 1.11 Send opens an email to the tester inbox with everything filled in, and Copy copies a short summary. FaultCam keeps its own log file for this | ✅ Sending works, with the email filled in (1.12, phone and tablet). 🧪 The short summary |
