@@ -2,6 +2,46 @@
 
 Each version's number and Android `versionCode`. To update, install the new APK over the old one: your clips and settings are kept.
 
+## 1.13 (versionCode 14), December 23, 2026
+
+**Tested on a Galaxy S24+ at 1080p 240** (Fault Watch, save and keep watching, auto-clean). Not yet tested on a phone: what happens when the phone is full, the Android 14 time limit after leaving FaultCam, TalkBack, and the layout on a tablet.
+
+A new camera screen, laid out like the phone's own camera.
+
+- **The picture fills the screen's width** (its height when the phone is sideways). The shutter, the thumbnail and Flip lie over the bottom of the picture, with FAULT WATCH and VIDEO under them.
+- **The top bar:** torch and sound at the left, the quality ("1080p / 240 fps") in the middle, and the Settings gear at the right. Tap one to change it. While recording, the bar shows the torch, a red dot with the time, and **Dark** in place of the gear.
+- **The machine name sits just above the shutter.** Tap it to change it. It says "No machine" when none is set, and it fades while recording.
+- **Lens buttons and zoom stops** over the picture: 0.6, 1, 2 and 3 on the back camera where the phone can zoom that far. Lenses have clearer names: Wide 1×, Ultra-wide 0.6×, Selfie, Selfie wide.
+- **The four-dot button** beside them opens Length, After the press and Brightness. Each opens a small picker with just that setting. While watching, only Length can be changed, up to what the running buffer holds. While recording a video, the four dots are hidden.
+- **Brightness is now a slider** with nine steps, and Auto to set it back to 0.
+- **If the phone delivers clearly fewer frames than you asked for, the screen says so while you record:** "201 fps" in amber next to the time.
+- **Nothing jumps around.** Buttons that don't apply right now fade out but keep their place.
+- A **Saved** line shows briefly after each clip, with Review and Delete. Undo and problem cards sit just above the controls.
+- The dark screen shows the time large.
+- If the microphone or camera is not allowed, there is a button that opens the permissions.
+- Holding "Hold to discard" just after pressing Stop no longer says "Discarded" when the clip is in fact being saved. Discarding the buffer while an earlier clip is still being written says that clip is kept.
+- **The screen no longer looks ready when it isn't.** If the camera sends no picture for 2 seconds, a card says so and for how long; it goes by itself when the picture returns. While Fault Watch is held up by an earlier clip that is still saving, a card says it is paused.
+- **A clip that can't reach the moment of the fault says so,** for example "This clip holds 5 s and ends 22 s too early", with the reason, and saves what there is.
+- **A clip that ends in the extra time keeps the countdown.** The countdown after the press no longer disappears when an earlier clip finishes saving.
+- **A second press within half a second of Stop is ignored,** with the button and the volume keys, so a double press doesn't start a new recording. Stop always works.
+- A custom length must be whole seconds from 1 to 600. Anything else is refused with a message, instead of being read wrongly.
+- Card buttons are no longer cut off on small phones held sideways: they stack when they don't fit side by side.
+- With TalkBack, the words under a button no longer select the whole row, and the Saved line is read out.
+
+Recording fixes:
+
+- **Fault Watch warns before the phone is full.** It checks the free space every few seconds and shows a card when there is less than about one clip plus 200 MB. The card goes when space is freed.
+- **A clip that doesn't fit waits for room instead of being lost.** A card asks you to free some space; the clip is saved as soon as there is room. It waits up to 10 minutes. On Android 14 and newer that is only while FaultCam is open (Clips too): after you leave FaultCam it waits at most 2½ minutes, because Android then stops protecting the save. A clip is written only when there is room for it plus a little to spare (5% and 32 MB), so it can't run out before the end, where the fault is. If the buffer itself can't be written, Fault Watch stops and saves what it had.
+- **A newer clip never waits behind an older one that has no room,** even after FaultCam was closed and opened again. If the older clip still doesn't fit, it isn't written and you're told it couldn't be saved, also when FaultCam was closed in between (the message shows the next time it's open).
+- **A long "Save the last…" leaves room for its own clip.** If the phone hasn't room for both the running buffer and the clip, the buffer is made shorter and the screen says so at the start, for example "Only room for the last 6 min 13 s, not 10 min". While watching, the lengths offered go no higher.
+- Problems about storage are said plainly ("the phone is full"), without file paths or error codes.
+- **Auto-clean and the clip list cope with storage that isn't ready,** for example just after the phone starts. Nothing is forgotten or deleted then, and FaultCam no longer closes with an error.
+- **Auto-clean writes what it did to FaultCam's log,** so a problem report shows it: what started it (app start, the daily job, a change in Settings), the settings, how many clips it looked at, and each clip it deleted with its age, size and the reason. It also notes when it is off or skipped.
+
+- **Leaving FaultCam while two recordings are still being written now protects both.** Before, only the newest was protected, so the phone could cut the older one off.
+- **"Save, keep watching" works straight away in a new Fault Watch,** even while a long clip from the previous one is still saving. Before, that fault could be lost with "Nothing to save yet".
+- **At 120 and 240 fps, recordings no longer start up to half a second late.** They can now start a moment before you press the button.
+
 ## 1.12 (versionCode 13), December 20, 2026, hot fix
 
 - **Reports go to the right inbox.** Send a problem report now addresses rhine0227@gmail.com. 1.11 filled in an old address.
