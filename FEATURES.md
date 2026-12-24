@@ -16,9 +16,9 @@ FaultCam is in early testing. Each feature below is marked with how far it has b
 
 ## Camera screen
 
-The camera screen was redesigned in 1.13, which is not yet tested on a phone. The camera pictures on this page are from an earlier version.
+The camera screen was redesigned in 1.13 and tested on the Galaxy S24+.
 
-<img src="screenshots/camera-video.jpg" width="240" alt="Camera screen in Video mode"> &nbsp; <img src="screenshots/camera-lenses.jpg" width="240" alt="Camera chips scrolled to show the lenses Front, Front 2 and the Light setting">
+<img src="screenshots/camera-fault-watch.jpg" width="240" alt="Camera screen in Fault Watch, ready to start"> &nbsp; <img src="screenshots/camera-recording.jpg" width="240" alt="Fault Watch running, with the red dot and time at the top"> &nbsp; <img src="screenshots/camera-options.jpg" width="240" alt="The four-dot options: Length, After and Brightness">
 
 | Feature | Status |
 |---|---|
@@ -129,8 +129,6 @@ Fault Watch records continuously but only holds on to the last few seconds. Pres
 | Changing auto-clean in Settings doesn't freeze the screen | 🧪 New in 1.10 |
 
 ## Settings
-
-<img src="screenshots/settings.jpg" width="260" alt="Settings screen">
 
 | Feature | Status |
 |---|---|

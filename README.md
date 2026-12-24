@@ -1,18 +1,18 @@
-﻿# FaultCam: test builds
+# FaultCam: test builds
 
 FaultCam is a free Android camera app for troubleshooting machines. It records at the fastest frame rate your phone allows (up to 120 or 240 fps on some phones). **Fault Watch** keeps only the seconds before you press the button, and the slow-motion player steps through them frame by frame, so you can see exactly what jammed, slipped or sparked.
 
 > **Early test version.** Most testing so far is on a Galaxy S24+, with a first check on a Galaxy Tab A9+, and some features haven't been tested on a real phone yet. That's what you're helping with. See [what works so far](FEATURES.md).
 
 <p>
-  <img src="screenshots/camera-video.jpg" width="240" alt="Camera screen in Video mode at 1080p 240 fps, showing about 462 MB a minute and room for 38 minutes">
+  <img src="screenshots/camera-fault-watch.jpg" width="240" alt="Camera screen in Fault Watch: torch and mic at the top left, 1080p 240 fps in the centre, Settings at the top right, zoom stops, machine label above the shutter, FAULT WATCH and VIDEO at the bottom">
   &nbsp;
-  <img src="screenshots/camera-fault-watch.jpg" width="240" alt="Camera screen in Fault Watch mode: Last 5 s, +0 s after, machine label, Start watching button">
+  <img src="screenshots/camera-recording.jpg" width="240" alt="Fault Watch running: red dot and time at the top, Dark button, hold to discard, stop, and save while it keeps watching">
   &nbsp;
-  <img src="screenshots/settings.jpg" width="240" alt="Settings: auto-delete after 30 days, storage limit, quality, HEVC, volume button action, darken screen while watching, camera report">
+  <img src="screenshots/camera-options.jpg" width="240" alt="The four-dot options: Length 5 s, After None, Brightness 0">
 </p>
 
-*Left to right: Video mode at 1080p 240 fps, which shows how much space a minute takes and how many minutes fit. Fault Watch, set to save the last 5 seconds (about 38 MB). Settings.*
+*Left to right: the camera screen in Fault Watch, ready to start. Fault Watch running, with only the red dot and time at the top. The four-dot options: how many seconds to keep, how long to keep recording after the press, and brightness.*
 
 ## Download
 
