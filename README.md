@@ -22,10 +22,17 @@ Needs Android 10 or newer.
 
 ## Install
 
-1. Download the APK on your phone. Or download it on a PC and copy it over.
-2. Open it. Android will ask you to allow installs from your browser or file manager. Allow it for that app.
-3. **Samsung phones:** if the install is blocked, turn off **Settings › Security and privacy › Auto Blocker**, install, then turn it back on.
-4. Open FaultCam and allow **Camera** and **Microphone**. **Videos** is only needed for the "All phone videos" tab.
+1. Download the APK on your phone. Or download it on a PC and copy it over. Chrome may say **"File might be harmful"**. It says that about every app that doesn't come from the Play Store. Tap **Download anyway**.
+2. Open it. Android will ask you to allow installs from your browser or file manager. Allow it for that app only. You can turn it off again after installing.
+3. If **Play Protect** warns about an unknown app, tap **More details › Install anyway**. If it offers to scan the app first, let it. Keep Play Protect turned on.
+4. **Samsung phones:** if the install is blocked, turn off **Settings › Security and privacy › Auto Blocker**, install, then turn it back on.
+5. Open FaultCam and allow **Camera** and **Microphone**. **Videos** is only needed for the "All phone videos" tab.
+
+Only install FaultCam from this page. FaultCam has no internet permission, so it can't send anything anywhere unless you share it yourself.
+
+More about installing apps from outside the Play Store, and doing it safely:
+- [Sideloading on Android, and how to do it more safely](https://www.malwarebytes.com/blog/how-to/2026/08/sideloading-on-android-what-it-is-why-its-risky-and-how-to-do-it-more-safely) (Malwarebytes)
+- [How to allow installs from unknown sources, phone by phone](https://www.androidcentral.com/allow-app-installs-unknown-sources) (Android Central)
 
 **Updating:** install the new APK over the old one. Your clips and settings are kept. Don't uninstall first: since 1.8 your clips live inside FaultCam, and uninstalling deletes them. To keep copies, use **Settings › Export all clips** first.
 
